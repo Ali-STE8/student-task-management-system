@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    color: #111827;
+}
+
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 20px auto;
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+h1, h2, h3 {
+    margin: 0 0 12px;
+}
+
+p {
+    margin: 6px 0;
+    line-height: 1.4;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 9px;
+    margin: 5px 0 10px;
+    border-radius: 9px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+textarea {
+    height: 65px;
+    resize: none;
+}
+
+button, .btn {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 9px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+button:hover, .btn:hover {
+    background: #1d4ed8;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 18px;
+}
+
+.task-card, .panel {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 14px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.task-card {
+    border-left: 5px solid #2563eb;
+}
+
+.task-card strong {
+    font-size: 16px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.stat-box {
+    background: #eef2ff;
+    padding: 12px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.stat-box h3 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.task-list {
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 800px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
